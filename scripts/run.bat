@@ -1,5 +1,5 @@
 @echo off
-rem Запуск из любой папки: скрипт сам переходит в корень проекта.
+rem Run from any directory: the script changes to the project root.
 cd /d "%~dp0\.."
 set "MODELSIM_DIR=C:\altera\13.0\modelsim_ase\win32aloem"
 if not exist "%MODELSIM_DIR%\vsim.exe" set "MODELSIM_DIR="
