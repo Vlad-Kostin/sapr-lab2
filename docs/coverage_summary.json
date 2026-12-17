@@ -1,0 +1,978 @@
+{
+  "tool": "Verilator 5.055 devel rev v5.054-650-g33beccb5b (mod)",
+  "method": "Identical coverage points are merged across hierarchy instances; a point is covered when at least one instance has a nonzero hit count.",
+  "modes": {
+    "baseline": {
+      "source": "build/coverage/baseline/coverage.dat",
+      "files": {
+        "rtl/apb_master.sv": {
+          "line": {
+            "covered": 9,
+            "total": 10,
+            "uncovered": [
+              {
+                "line": 21,
+                "point": "block"
+              }
+            ],
+            "percent": 90.0
+          },
+          "expr": {
+            "covered": 4,
+            "total": 9,
+            "uncovered": [
+              {
+                "line": 17,
+                "point": "((pready !== 1'h0)==0 && (pslverr !== 1'h0)==0) => 0"
+              },
+              {
+                "line": 21,
+                "point": "(pready==0) => 1"
+              },
+              {
+                "line": 21,
+                "point": "(pready==1) => 0"
+              },
+              {
+                "line": 22,
+                "point": "((pslverr !== expect_error)==1) => 1"
+              },
+              {
+                "line": 22,
+                "point": "(wr==0 && (prdata !== expected)==1) => 1"
+              }
+            ],
+            "percent": 44.4
+          },
+          "toggle": {
+            "covered": 150,
+            "total": 204,
+            "uncovered": [
+              {
+                "line": 6,
+                "point": "paddr[10]:0->1"
+              },
+              {
+                "line": 6,
+                "point": "paddr[10]:1->0"
+              },
+              {
+                "line": 6,
+                "point": "paddr[11]:0->1"
+              },
+              {
+                "line": 6,
+                "point": "paddr[11]:1->0"
+              },
+              {
+                "line": 6,
+                "point": "paddr[12]:0->1"
+              },
+              {
+                "line": 6,
+                "point": "paddr[12]:1->0"
+              },
+              {
+                "line": 6,
+                "point": "paddr[13]:0->1"
+              },
+              {
+                "line": 6,
+                "point": "paddr[13]:1->0"
+              },
+              {
+                "line": 6,
+                "point": "paddr[14]:0->1"
+              },
+              {
+                "line": 6,
+                "point": "paddr[14]:1->0"
+              },
+              {
+                "line": 6,
+                "point": "paddr[15]:0->1"
+              },
+              {
+                "line": 6,
+                "point": "paddr[15]:1->0"
+              },
+              {
+                "line": 6,
+                "point": "paddr[16]:0->1"
+              },
+              {
+                "line": 6,
+                "point": "paddr[16]:1->0"
+              },
+              {
+                "line": 6,
+                "point": "paddr[17]:0->1"
+              },
+              {
+                "line": 6,
+                "point": "paddr[17]:1->0"
+              },
+              {
+                "line": 6,
+                "point": "paddr[18]:0->1"
+              },
+              {
+                "line": 6,
+                "point": "paddr[18]:1->0"
+              },
+              {
+                "line": 6,
+                "point": "paddr[19]:0->1"
+              },
+              {
+                "line": 6,
+                "point": "paddr[19]:1->0"
+              },
+              {
+                "line": 6,
+                "point": "paddr[20]:0->1"
+              },
+              {
+                "line": 6,
+                "point": "paddr[20]:1->0"
+              },
+              {
+                "line": 6,
+                "point": "paddr[21]:0->1"
+              },
+              {
+                "line": 6,
+                "point": "paddr[21]:1->0"
+              },
+              {
+                "line": 6,
+                "point": "paddr[22]:0->1"
+              },
+              {
+                "line": 6,
+                "point": "paddr[22]:1->0"
+              },
+              {
+                "line": 6,
+                "point": "paddr[23]:0->1"
+              },
+              {
+                "line": 6,
+                "point": "paddr[23]:1->0"
+              },
+              {
+                "line": 6,
+                "point": "paddr[24]:0->1"
+              },
+              {
+                "line": 6,
+                "point": "paddr[24]:1->0"
+              },
+              {
+                "line": 6,
+                "point": "paddr[25]:0->1"
+              },
+              {
+                "line": 6,
+                "point": "paddr[25]:1->0"
+              },
+              {
+                "line": 6,
+                "point": "paddr[26]:0->1"
+              },
+              {
+                "line": 6,
+                "point": "paddr[26]:1->0"
+              },
+              {
+                "line": 6,
+                "point": "paddr[27]:0->1"
+              },
+              {
+                "line": 6,
+                "point": "paddr[27]:1->0"
+              },
+              {
+                "line": 6,
+                "point": "paddr[28]:0->1"
+              },
+              {
+                "line": 6,
+                "point": "paddr[28]:1->0"
+              },
+              {
+                "line": 6,
+                "point": "paddr[29]:0->1"
+              },
+              {
+                "line": 6,
+                "point": "paddr[29]:1->0"
+              },
+              {
+                "line": 6,
+                "point": "paddr[30]:0->1"
+              },
+              {
+                "line": 6,
+                "point": "paddr[30]:1->0"
+              },
+              {
+                "line": 6,
+                "point": "paddr[31]:0->1"
+              },
+              {
+                "line": 6,
+                "point": "paddr[31]:1->0"
+              },
+              {
+                "line": 6,
+                "point": "paddr[4]:0->1"
+              },
+              {
+                "line": 6,
+                "point": "paddr[4]:1->0"
+              },
+              {
+                "line": 6,
+                "point": "paddr[5]:0->1"
+              },
+              {
+                "line": 6,
+                "point": "paddr[5]:1->0"
+              },
+              {
+                "line": 6,
+                "point": "paddr[6]:0->1"
+              },
+              {
+                "line": 6,
+                "point": "paddr[6]:1->0"
+              },
+              {
+                "line": 6,
+                "point": "paddr[7]:0->1"
+              },
+              {
+                "line": 6,
+                "point": "paddr[7]:1->0"
+              },
+              {
+                "line": 6,
+                "point": "paddr[9]:0->1"
+              },
+              {
+                "line": 6,
+                "point": "paddr[9]:1->0"
+              }
+            ],
+            "percent": 73.5
+          }
+        },
+        "rtl/apb_slave.sv": {
+          "toggle": {
+            "covered": 314,
+            "total": 464,
+            "uncovered": [
+              {
+                "line": 5,
+                "point": "paddr[10]:0->1"
+              },
+              {
+                "line": 5,
+                "point": "paddr[10]:1->0"
+              },
+              {
+                "line": 5,
+                "point": "paddr[11]:0->1"
+              },
+              {
+                "line": 5,
+                "point": "paddr[11]:1->0"
+              },
+              {
+                "line": 5,
+                "point": "paddr[12]:0->1"
+              },
+              {
+                "line": 5,
+                "point": "paddr[12]:1->0"
+              },
+              {
+                "line": 5,
+                "point": "paddr[13]:0->1"
+              },
+              {
+                "line": 5,
+                "point": "paddr[13]:1->0"
+              },
+              {
+                "line": 5,
+                "point": "paddr[14]:0->1"
+              },
+              {
+                "line": 5,
+                "point": "paddr[14]:1->0"
+              },
+              {
+                "line": 5,
+                "point": "paddr[15]:0->1"
+              },
+              {
+                "line": 5,
+                "point": "paddr[15]:1->0"
+              },
+              {
+                "line": 5,
+                "point": "paddr[16]:0->1"
+              },
+              {
+                "line": 5,
+                "point": "paddr[16]:1->0"
+              },
+              {
+                "line": 5,
+                "point": "paddr[17]:0->1"
+              },
+              {
+                "line": 5,
+                "point": "paddr[17]:1->0"
+              },
+              {
+                "line": 5,
+                "point": "paddr[18]:0->1"
+              },
+              {
+                "line": 5,
+                "point": "paddr[18]:1->0"
+              },
+              {
+                "line": 5,
+                "point": "paddr[19]:0->1"
+              },
+              {
+                "line": 5,
+                "point": "paddr[19]:1->0"
+              },
+              {
+                "line": 5,
+                "point": "paddr[20]:0->1"
+              },
+              {
+                "line": 5,
+                "point": "paddr[20]:1->0"
+              },
+              {
+                "line": 5,
+                "point": "paddr[21]:0->1"
+              },
+              {
+                "line": 5,
+                "point": "paddr[21]:1->0"
+              },
+              {
+                "line": 5,
+                "point": "paddr[22]:0->1"
+              },
+              {
+                "line": 5,
+                "point": "paddr[22]:1->0"
+              },
+              {
+                "line": 5,
+                "point": "paddr[23]:0->1"
+              },
+              {
+                "line": 5,
+                "point": "paddr[23]:1->0"
+              },
+              {
+                "line": 5,
+                "point": "paddr[24]:0->1"
+              },
+              {
+                "line": 5,
+                "point": "paddr[24]:1->0"
+              },
+              {
+                "line": 5,
+                "point": "paddr[25]:0->1"
+              },
+              {
+                "line": 5,
+                "point": "paddr[25]:1->0"
+              },
+              {
+                "line": 5,
+                "point": "paddr[26]:0->1"
+              },
+              {
+                "line": 5,
+                "point": "paddr[26]:1->0"
+              },
+              {
+                "line": 5,
+                "point": "paddr[27]:0->1"
+              },
+              {
+                "line": 5,
+                "point": "paddr[27]:1->0"
+              },
+              {
+                "line": 5,
+                "point": "paddr[28]:0->1"
+              },
+              {
+                "line": 5,
+                "point": "paddr[28]:1->0"
+              },
+              {
+                "line": 5,
+                "point": "paddr[29]:0->1"
+              },
+              {
+                "line": 5,
+                "point": "paddr[29]:1->0"
+              },
+              {
+                "line": 5,
+                "point": "paddr[30]:0->1"
+              },
+              {
+                "line": 5,
+                "point": "paddr[30]:1->0"
+              },
+              {
+                "line": 5,
+                "point": "paddr[31]:0->1"
+              },
+              {
+                "line": 5,
+                "point": "paddr[31]:1->0"
+              },
+              {
+                "line": 5,
+                "point": "paddr[4]:0->1"
+              },
+              {
+                "line": 5,
+                "point": "paddr[4]:1->0"
+              },
+              {
+                "line": 5,
+                "point": "paddr[5]:0->1"
+              },
+              {
+                "line": 5,
+                "point": "paddr[5]:1->0"
+              },
+              {
+                "line": 5,
+                "point": "paddr[6]:0->1"
+              },
+              {
+                "line": 5,
+                "point": "paddr[6]:1->0"
+              },
+              {
+                "line": 5,
+                "point": "paddr[7]:0->1"
+              },
+              {
+                "line": 5,
+                "point": "paddr[7]:1->0"
+              },
+              {
+                "line": 5,
+                "point": "paddr[9]:0->1"
+              },
+              {
+                "line": 5,
+                "point": "paddr[9]:1->0"
+              },
+              {
+                "line": 9,
+                "point": "date_value[10]:0->1"
+              },
+              {
+                "line": 9,
+                "point": "date_value[10]:1->0"
+              },
+              {
+                "line": 9,
+                "point": "date_value[12]:0->1"
+              },
+              {
+                "line": 9,
+                "point": "date_value[12]:1->0"
+              },
+              {
+                "line": 9,
+                "point": "date_value[14]:0->1"
+              },
+              {
+                "line": 9,
+                "point": "date_value[14]:1->0"
+              },
+              {
+                "line": 9,
+                "point": "date_value[16]:0->1"
+              },
+              {
+                "line": 9,
+                "point": "date_value[16]:1->0"
+              },
+              {
+                "line": 9,
+                "point": "date_value[18]:0->1"
+              },
+              {
+                "line": 9,
+                "point": "date_value[18]:1->0"
+              },
+              {
+                "line": 9,
+                "point": "date_value[19]:0->1"
+              },
+              {
+                "line": 9,
+                "point": "date_value[19]:1->0"
+              },
+              {
+                "line": 9,
+                "point": "date_value[21]:0->1"
+              },
+              {
+                "line": 9,
+                "point": "date_value[21]:1->0"
+              },
+              {
+                "line": 9,
+                "point": "date_value[22]:0->1"
+              },
+              {
+                "line": 9,
+                "point": "date_value[22]:1->0"
+              },
+              {
+                "line": 9,
+                "point": "date_value[26]:0->1"
+              },
+              {
+                "line": 9,
+                "point": "date_value[26]:1->0"
+              },
+              {
+                "line": 9,
+                "point": "date_value[31]:0->1"
+              },
+              {
+                "line": 9,
+                "point": "date_value[31]:1->0"
+              },
+              {
+                "line": 9,
+                "point": "date_value[4]:0->1"
+              },
+              {
+                "line": 9,
+                "point": "date_value[4]:1->0"
+              },
+              {
+                "line": 9,
+                "point": "given_name[0]:0->1"
+              },
+              {
+                "line": 9,
+                "point": "given_name[0]:1->0"
+              },
+              {
+                "line": 9,
+                "point": "given_name[10]:0->1"
+              },
+              {
+                "line": 9,
+                "point": "given_name[10]:1->0"
+              },
+              {
+                "line": 9,
+                "point": "given_name[11]:0->1"
+              },
+              {
+                "line": 9,
+                "point": "given_name[11]:1->0"
+              },
+              {
+                "line": 9,
+                "point": "given_name[12]:0->1"
+              },
+              {
+                "line": 9,
+                "point": "given_name[12]:1->0"
+              },
+              {
+                "line": 9,
+                "point": "given_name[13]:0->1"
+              },
+              {
+                "line": 9,
+                "point": "given_name[13]:1->0"
+              },
+              {
+                "line": 9,
+                "point": "given_name[15]:0->1"
+              },
+              {
+                "line": 9,
+                "point": "given_name[15]:1->0"
+              },
+              {
+                "line": 9,
+                "point": "given_name[16]:0->1"
+              },
+              {
+                "line": 9,
+                "point": "given_name[16]:1->0"
+              },
+              {
+                "line": 9,
+                "point": "given_name[17]:0->1"
+              },
+              {
+                "line": 9,
+                "point": "given_name[17]:1->0"
+              },
+              {
+                "line": 9,
+                "point": "given_name[1]:0->1"
+              },
+              {
+                "line": 9,
+                "point": "given_name[1]:1->0"
+              },
+              {
+                "line": 9,
+                "point": "given_name[20]:0->1"
+              },
+              {
+                "line": 9,
+                "point": "given_name[20]:1->0"
+              },
+              {
+                "line": 9,
+                "point": "given_name[21]:0->1"
+              },
+              {
+                "line": 9,
+                "point": "given_name[21]:1->0"
+              },
+              {
+                "line": 9,
+                "point": "given_name[23]:0->1"
+              },
+              {
+                "line": 9,
+                "point": "given_name[23]:1->0"
+              },
+              {
+                "line": 9,
+                "point": "given_name[24]:0->1"
+              },
+              {
+                "line": 9,
+                "point": "given_name[24]:1->0"
+              },
+              {
+                "line": 9,
+                "point": "given_name[27]:0->1"
+              },
+              {
+                "line": 9,
+                "point": "given_name[27]:1->0"
+              },
+              {
+                "line": 9,
+                "point": "given_name[29]:0->1"
+              },
+              {
+                "line": 9,
+                "point": "given_name[29]:1->0"
+              },
+              {
+                "line": 9,
+                "point": "given_name[31]:0->1"
+              },
+              {
+                "line": 9,
+                "point": "given_name[31]:1->0"
+              },
+              {
+                "line": 9,
+                "point": "given_name[3]:0->1"
+              },
+              {
+                "line": 9,
+                "point": "given_name[3]:1->0"
+              },
+              {
+                "line": 9,
+                "point": "given_name[4]:0->1"
+              },
+              {
+                "line": 9,
+                "point": "given_name[4]:1->0"
+              },
+              {
+                "line": 9,
+                "point": "given_name[5]:0->1"
+              },
+              {
+                "line": 9,
+                "point": "given_name[5]:1->0"
+              },
+              {
+                "line": 9,
+                "point": "given_name[7]:0->1"
+              },
+              {
+                "line": 9,
+                "point": "given_name[7]:1->0"
+              },
+              {
+                "line": 9,
+                "point": "given_name[9]:0->1"
+              },
+              {
+                "line": 9,
+                "point": "given_name[9]:1->0"
+              },
+              {
+                "line": 9,
+                "point": "surname[0]:0->1"
+              },
+              {
+                "line": 9,
+                "point": "surname[0]:1->0"
+              },
+              {
+                "line": 9,
+                "point": "surname[10]:0->1"
+              },
+              {
+                "line": 9,
+                "point": "surname[10]:1->0"
+              },
+              {
+                "line": 9,
+                "point": "surname[11]:0->1"
+              },
+              {
+                "line": 9,
+                "point": "surname[11]:1->0"
+              },
+              {
+                "line": 9,
+                "point": "surname[13]:0->1"
+              },
+              {
+                "line": 9,
+                "point": "surname[13]:1->0"
+              },
+              {
+                "line": 9,
+                "point": "surname[15]:0->1"
+              },
+              {
+                "line": 9,
+                "point": "surname[15]:1->0"
+              },
+              {
+                "line": 9,
+                "point": "surname[1]:0->1"
+              },
+              {
+                "line": 9,
+                "point": "surname[1]:1->0"
+              },
+              {
+                "line": 9,
+                "point": "surname[20]:0->1"
+              },
+              {
+                "line": 9,
+                "point": "surname[20]:1->0"
+              },
+              {
+                "line": 9,
+                "point": "surname[21]:0->1"
+              },
+              {
+                "line": 9,
+                "point": "surname[21]:1->0"
+              },
+              {
+                "line": 9,
+                "point": "surname[23]:0->1"
+              },
+              {
+                "line": 9,
+                "point": "surname[23]:1->0"
+              },
+              {
+                "line": 9,
+                "point": "surname[26]:0->1"
+              },
+              {
+                "line": 9,
+                "point": "surname[26]:1->0"
+              },
+              {
+                "line": 9,
+                "point": "surname[28]:0->1"
+              },
+              {
+                "line": 9,
+                "point": "surname[28]:1->0"
+              },
+              {
+                "line": 9,
+                "point": "surname[29]:0->1"
+              },
+              {
+                "line": 9,
+                "point": "surname[29]:1->0"
+              },
+              {
+                "line": 9,
+                "point": "surname[31]:0->1"
+              },
+              {
+                "line": 9,
+                "point": "surname[31]:1->0"
+              },
+              {
+                "line": 9,
+                "point": "surname[3]:0->1"
+              },
+              {
+                "line": 9,
+                "point": "surname[3]:1->0"
+              },
+              {
+                "line": 9,
+                "point": "surname[5]:0->1"
+              },
+              {
+                "line": 9,
+                "point": "surname[5]:1->0"
+              },
+              {
+                "line": 9,
+                "point": "surname[7]:0->1"
+              },
+              {
+                "line": 9,
+                "point": "surname[7]:1->0"
+              }
+            ],
+            "percent": 67.7
+          },
+          "expr": {
+            "covered": 24,
+            "total": 24,
+            "uncovered": [],
+            "percent": 100.0
+          },
+          "line": {
+            "covered": 19,
+            "total": 19,
+            "uncovered": [],
+            "percent": 100.0
+          },
+          "branch": {
+            "covered": 23,
+            "total": 23,
+            "uncovered": [],
+            "percent": 100.0
+          }
+        }
+      }
+    },
+    "extended": {
+      "source": "build/coverage/extended/coverage.dat",
+      "files": {
+        "rtl/apb_master.sv": {
+          "line": {
+            "covered": 9,
+            "total": 10,
+            "uncovered": [
+              {
+                "line": 21,
+                "point": "block"
+              }
+            ],
+            "percent": 90.0
+          },
+          "expr": {
+            "covered": 4,
+            "total": 9,
+            "uncovered": [
+              {
+                "line": 17,
+                "point": "((pready !== 1'h0)==0 && (pslverr !== 1'h0)==0) => 0"
+              },
+              {
+                "line": 21,
+                "point": "(pready==0) => 1"
+              },
+              {
+                "line": 21,
+                "point": "(pready==1) => 0"
+              },
+              {
+                "line": 22,
+                "point": "((pslverr !== expect_error)==1) => 1"
+              },
+              {
+                "line": 22,
+                "point": "(wr==0 && (prdata !== expected)==1) => 1"
+              }
+            ],
+            "percent": 44.4
+          },
+          "toggle": {
+            "covered": 204,
+            "total": 204,
+            "uncovered": [],
+            "percent": 100.0
+          }
+        },
+        "rtl/apb_slave.sv": {
+          "toggle": {
+            "covered": 464,
+            "total": 464,
+            "uncovered": [],
+            "percent": 100.0
+          },
+          "expr": {
+            "covered": 24,
+            "total": 24,
+            "uncovered": [],
+            "percent": 100.0
+          },
+          "line": {
+            "covered": 19,
+            "total": 19,
+            "uncovered": [],
+            "percent": 100.0
+          },
+          "branch": {
+            "covered": 23,
+            "total": 23,
+            "uncovered": [],
+            "percent": 100.0
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+Analysis & Synthesis Status : Successful - Thu Dec 17 18:32:13 2026
+Quartus II 64-Bit Version : 13.0.0 Build 156 04/24/2013 SJ Web Edition
+Revision Name : apb_lab2
+Top-level Entity Name : apb_top
+Family : Cyclone II
+Total logic elements : 272
+    Total combinational functions : 144
+    Dedicated logic registers : 128
+Total registers : 128
+Total pins : 103
+Total virtual pins : 0
+Total memory bits : 0
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 0

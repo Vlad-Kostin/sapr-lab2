@@ -6,3 +6,7 @@ vsim.wlf
 *.wlf
 *.log
 __pycache__/
+build/
+synth/db/
+synth/incremental_db/
+synth/output_files/

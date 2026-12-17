@@ -1,0 +1,11 @@
+set_global_assignment -name FAMILY "Cyclone II"
+set_global_assignment -name DEVICE EP2C20F484C7
+set_global_assignment -name TOP_LEVEL_ENTITY apb_top
+set_global_assignment -name ORIGINAL_QUARTUS_VERSION 13.0.0
+set_global_assignment -name PROJECT_CREATION_TIME_DATE "18:45:00  December 17, 2026"
+set_global_assignment -name LAST_QUARTUS_VERSION "13.0.0 Web Edition"
+set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/apb_slave.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../rtl/apb_top.sv
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files
+set_global_assignment -name ERROR_CHECK_FREQUENCY_DIVISOR 1
+set_global_assignment -name NOMINAL_CORE_SUPPLY_VOLTAGE 1.2V
